@@ -1,6 +1,6 @@
 package uk.ac.westminster.products_api;
 
-public abstract class Product {
+public class Product {
 
     public Long id;
     public String name;
@@ -13,8 +13,6 @@ public abstract class Product {
         this.price = price;
     }
 
-    public abstract String getSummary();
-
     public Long getId() { return id; }
     public String getName() { return name; }
     public double getPrice() { return price; }
@@ -22,9 +20,11 @@ public abstract class Product {
     public void setId(Long id) {
         this.id = id;
     }
+
     public void setName(String name) {
         this.name = name;
     }
+
     public void setPrice(double price) {
         this.price = price;
     }
